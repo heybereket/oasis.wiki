@@ -6,5 +6,5 @@ _An organised index of all wiki pages!_
 
 <details open>
 <summary><b><code>api</code> Documentation</b></summary>
-- [API Quick Start](Api/Setup.md)
+- <a href="API/Setup.md">API Quick Start</a>
 </details>
