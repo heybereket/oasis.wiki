@@ -1,4 +1,4 @@
-## Oasis Wiki
+**Oasis Wiki**
 _Here's a organised index of all the pages in the Wiki!_
 - [Homepage](Home.md)
 
