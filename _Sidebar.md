@@ -21,7 +21,11 @@ _An organised index of all wiki pages!_
     </ul>
 </details>
 
-<b>Other Pages</b>
-<ul>
-<li><a href="Home.md">Wiki Homepage</a></li>
-</ul>
+<details open>
+    <summary>
+        <b>Other Pages</b>
+    </summary>
+    <ul>
+        <li><a href="Home.md">Wiki Homepage</a></li>
+    </ul>
+</details>
