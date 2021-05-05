@@ -1,2 +1,2 @@
-hello world
+**📚 Oasis Wiki**
 # testing
