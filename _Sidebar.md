@@ -2,13 +2,26 @@
 
 _An organised index of all wiki pages!_
 
-- [Homepage](Home.md)
-
 <details open>
     <summary>
         <b><code>api</code> Documentation</b>
     </summary>
     <ul>
         <li><a href="API/Setup.md">API Quick Start</a></li>
+        <li><a href="API/TypeORM_Migration.md">TypeORM Migration</a></li>
     </ul>
 </details>
+
+<br>
+
+<details open>
+    <summary>
+        <b><code>web</code> Documentation</b>
+    </summary>
+    <ul>
+        <li><a href="Web/Custom_TailwindCSS.md">Custom TailwindCSS Config</a></li>
+    </ul>
+</details>
+
+<b>Other Pages</b>
+<li><a href="Home.md">Wiki Homepage</a></li>
