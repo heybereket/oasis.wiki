@@ -7,8 +7,8 @@ _An organised index of all wiki pages!_
         <b><code>api</code> Documentation</b>
     </summary>
     <ul>
-        <li><a href="API_Setup">API Quick Start</a></li>
-        <li><a href="TypeORM_Migration">TypeORM Migration</a></li>
+        <li><a href="API Quick Start">API Quick Start</a></li>
+        <li><a href="TypeORM Migration">TypeORM Migration</a></li>
     </ul>
 </details>
 
@@ -17,7 +17,7 @@ _An organised index of all wiki pages!_
         <b><code>web</code> Documentation</b>
     </summary>
     <ul>
-        <li><a href="Custom_TailwindCSS">Custom TailwindCSS Config</a></li>
+        <li><a href="Custom TailwindCSS Config">Custom TailwindCSS Config</a></li>
     </ul>
 </details>
 
