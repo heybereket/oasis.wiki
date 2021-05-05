@@ -23,10 +23,19 @@ _An organised index of all wiki pages!_
 
 <details open>
     <summary>
+        <b>Guides</b>
+    </summary>
+    <ul>
+        <li><a href="NGINX Setup Guide">NGINX Setup Guide</a></li>
+    </ul>
+</details>
+
+<details open>
+    <summary>
         <b>Other Pages</b>
     </summary>
     <ul>
         <li><a href="Home">Wiki Homepage</a></li>
-        <li><a href="NGINX Setup Guide">NGINX Setup Guide</a></li>
+        <li><a href="Repo Structure">Repo Structure</a></li>
     </ul>
 </details>
