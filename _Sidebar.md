@@ -1,3 +1,3 @@
 **📚 Oasis Wiki**
 ## General Pages
-[`Home`](Home.md)
+[Home](Home.md): Wiki Homepage
