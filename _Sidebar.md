@@ -1,5 +1,5 @@
-### Oasis Wiki
-_Here's a organised index of all the pages in the Wiki!_
+### Directory
+_An organised index of all wiki pages!_
 - [Homepage](Home.md)
 
 <details open>
