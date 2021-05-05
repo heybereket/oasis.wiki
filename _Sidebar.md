@@ -1,2 +1,3 @@
 **📚 Oasis Wiki**
-# testing
+## General Pages
+[`Home`](Home.md)
