@@ -3,7 +3,8 @@ _Follow these steps to get started with running the `api` package!_
 **Prerequisites**<br>
 This guide assumes you have already:
 
-- Cloned the Repo
+- Installed the required dependencies (Redis and PostgreSQL if you're going to use it).
+- Cloned the repository to an appropriate location.
 - Setup `yarn` and installed packages.
 
 **Main Guide**<br>
