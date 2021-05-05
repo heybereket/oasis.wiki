@@ -1,5 +1,3 @@
-### `api` Quick Start
-
 _Follow these steps to get started with running the `api` package!_
 
 **Preresquites**
