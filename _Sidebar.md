@@ -27,5 +27,6 @@ _An organised index of all wiki pages!_
     </summary>
     <ul>
         <li><a href="Home">Wiki Homepage</a></li>
+        <li><a href="NGINX Setup Guide">NGINX Setup Guide</a></li>
     </ul>
 </details>
