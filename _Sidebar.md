@@ -1,5 +1,5 @@
-### Oasis Wiki
-- [Homepage](Home.md)
+#### Oasis Wiki
+### - [Homepage](Home.md)
 
 <details open>
 <summary><b>General Pages</b></summary>
