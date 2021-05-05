@@ -1,5 +1,4 @@
-### 📚 Oasis Wiki
-
+### Oasis Wiki
 - [Homepage](Home.md)
 
 <details open>
