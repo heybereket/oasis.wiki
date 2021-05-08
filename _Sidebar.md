@@ -17,6 +17,7 @@ _An organised index of all wiki pages!_
         <b><code>web</code> Documentation</b>
     </summary>
     <ul>
+        <li><a href="Web Quick Start">Web Quick Start</a></li>
         <li><a href="Custom TailwindCSS Config">Custom TailwindCSS Config</a></li>
     </ul>
 </details>
