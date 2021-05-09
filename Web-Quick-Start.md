@@ -1,10 +1,8 @@
 _Follow these steps to get started with running the `web` package!_
 
 **Prerequisites**<br>
-This guide assumes you have already:
-
-- Setup [api](API-Quick-Start)
-- Setup `yarn` and installed packages.
+- Setup the [API](API-Quick-Start)
+- Run `yarn` in root to install all dependencies.
 
 **Installation**<br>
 1. Populate `.env` file in `packages/web`
