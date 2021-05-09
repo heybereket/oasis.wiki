@@ -7,7 +7,7 @@ _An organised index of all wiki pages!_
         <b><code>api</code> Documentation</b>
     </summary>
     <ul>
-        <li><a href="API Quick Start">API Quick Start</a></li>
+        <li><a href="https://github.com/oasis-sh/oasis/wiki/%F0%9F%94%A8-API-Quick-Start">API Quick Start</a></li>
         <li><a href="TypeORM Migration">TypeORM Migration</a></li>
     </ul>
 </details>
